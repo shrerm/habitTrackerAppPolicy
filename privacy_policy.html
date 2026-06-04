@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Habit Tracker</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f7f8fa;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #1a73e8;
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; font-size: 0.95rem; opacity: 0.85; }
+
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 32px 36px;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #1a73e8;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2 .icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: #e8f0fe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 12px; font-size: 0.97rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 8px 0 12px 0;
+      padding-left: 20px;
+      font-size: 0.97rem;
+    }
+    ul li { margin-bottom: 6px; }
+
+    .badge {
+      display: inline-block;
+      background: #e8f5e9;
+      color: #2e7d32;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    a { color: #1a73e8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: #e8f0fe;
+      border-left: 4px solid #1a73e8;
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      font-size: 0.97rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #888;
+      padding-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p>Habit Tracker &nbsp;·&nbsp; Effective date: June 4, 2025</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <div class="highlight-box">
+      <strong>Your data never leaves your device.</strong> Habit Tracker stores everything locally on your phone and does not transmit any information to external servers, third parties, or the developer.
+    </div>
+    <p>This policy explains what data the app stores, how it is used, and your rights regarding that data.</p>
+  </div>
+
+  <!-- 1 -->
+  <div class="card">
+    <h2><span class="icon">📋</span> Information We Collect</h2>
+    <p>Habit Tracker collects <strong>no personal information</strong>. The only data that exists is what you choose to enter into the app:</p>
+    <ul>
+      <li>Habit names, categories, notes, and schedules you create</li>
+      <li>Log entries (dates, values, completion status) you record</li>
+      <li>App preferences (theme, sort order, notification times)</li>
+    </ul>
+    <p>All of this data is stored exclusively in a local SQLite database and local device preferences on your device.</p>
+  </div>
+
+  <!-- 2 -->
+  <div class="card">
+    <h2><span class="icon">🔒</span> Local Storage Only <span class="badge">On-device</span></h2>
+    <p>All habit data and logs are saved to a local SQLite database on your device using the <em>sqflite</em> library. Preferences (theme, notification settings, score window) are stored in the device's local shared preferences storage.</p>
+    <p>Neither the database file nor preference values are uploaded anywhere. The developer has no access to this data.</p>
+  </div>
+
+  <!-- 3 -->
+  <div class="card">
+    <h2><span class="icon">🔔</span> Notifications</h2>
+    <p>Habit Tracker can send local push notifications to remind you about scheduled habits. These notifications are:</p>
+    <ul>
+      <li>Generated entirely on your device — no remote push service is used</li>
+      <li>Scheduled based solely on the reminder times you configure in the app</li>
+      <li>Controlled by your device's notification permission settings, which you can revoke at any time</li>
+    </ul>
+  </div>
+
+  <!-- 4 -->
+  <div class="card">
+    <h2><span class="icon">📤</span> Backup &amp; Export</h2>
+    <p>The app provides optional backup and export features:</p>
+    <ul>
+      <li><strong>Export Backup</strong> – generates a CSV file from your local data and shares it via your device's share sheet. You choose where it goes (your files, email, cloud storage, etc.). The app itself does not upload anything.</li>
+      <li><strong>Import Backup</strong> – reads a CSV file you select from your device and restores data locally. No data is sent anywhere during this process.</li>
+      <li><strong>CSV Export</strong> – copies log data to your clipboard for individual habits. This stays on your device unless you paste it elsewhere.</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
+  <div class="card">
+    <h2><span class="icon">📊</span> Analytics &amp; Third Parties</h2>
+    <p>Habit Tracker does <strong>not</strong> include:</p>
+    <ul>
+      <li>Analytics or crash-reporting SDKs (no Firebase, no Crashlytics, no Sentry)</li>
+      <li>Advertising networks or ad SDKs</li>
+      <li>Social media integrations</li>
+      <li>Any third-party service that receives your data</li>
+    </ul>
+  </div>
+
+  <!-- 6 -->
+  <div class="card">
+    <h2><span class="icon">👶</span> Children's Privacy</h2>
+    <p>Habit Tracker does not knowingly collect data from anyone, including children under 13. Because no data leaves the device, there is no server-side collection for any age group.</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="card">
+    <h2><span class="icon">🗑️</span> Deleting Your Data</h2>
+    <p>You are in full control of your data at all times:</p>
+    <ul>
+      <li>Delete individual habits or log entries within the app</li>
+      <li>Use <strong>Settings → Data &amp; Privacy → Clear Old Logs</strong> to remove logs older than 12 months</li>
+      <li>Uninstalling the app removes all locally stored data permanently</li>
+    </ul>
+  </div>
+
+  <!-- 8 -->
+  <div class="card">
+    <h2><span class="icon">🔄</span> Changes to This Policy</h2>
+    <p>If this privacy policy is updated, the new version will be published at the same URL with a revised effective date. Continued use of the app after any changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <!-- 9 -->
+  <div class="card">
+    <h2><span class="icon">✉️</span> Contact</h2>
+    <p>If you have any questions or concerns about this privacy policy, please reach out:</p>
+    <p><strong>Email:</strong> <a href="mailto:shrerm@gmail.com">shrerm@gmail.com</a></p>
+    <p>You can also send feedback directly from within the app via <strong>Settings → Contact Us</strong>.</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Habit Tracker. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
